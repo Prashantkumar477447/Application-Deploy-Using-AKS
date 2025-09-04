@@ -12,9 +12,6 @@ The app consists of multiple microservices:
 
 ---
 
-## 🚀 Architecture
-
-
 
 ---
 
@@ -81,18 +78,21 @@ kubectl get svc
 ### Option A: Port Forward (Quick Test)
 
 ```bash
-kubectl port-forward svc/vote 8080:80
-![WhatsApp Image 2025-09-04 at 15 11 57_118a857f](https://github.com/user-attachments/assets/922d0c75-fcb1-43ec-9815-3dcc3647d415)
+kubectl port-forward svc/vote 8080:8085
 
-kubectl port-forward svc/result 8081:80
-![WhatsApp Image 2025-09-04 at 15 12 51_6af0d145](https://github.com/user-attachments/assets/9b312160-bb76-42ac-9b39-2aaef4df60c3)
+kubectl port-forward svc/result 8081:8086
+
 
 ```
 
 Now open in browser:
 
 * Vote App → [http://localhost:8080](http://localhost:8080)
+  ![WhatsApp Image 2025-09-04 at 15 11 57_14c093fe](https://github.com/user-attachments/assets/6bba8022-1584-4b8d-a859-b6e4c3738c99)
+
 * Result App → [http://localhost:8081](http://localhost:8081)
+  ![WhatsApp Image 2025-09-04 at 15 12 51_b70edd78](https://github.com/user-attachments/assets/730d7477-37ca-488c-8c00-893f2109f654)
+
 
 ### Option B: Expose with LoadBalancer (Recommended for Azure)
 
@@ -143,7 +143,3 @@ Check running pods and services:
 kubectl get all
 ```
 
----
-
-p page)** section in the README for more GitHub presentation?
-```
